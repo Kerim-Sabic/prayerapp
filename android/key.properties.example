@@ -1,0 +1,4 @@
+storePassword=change-me
+keyPassword=change-me
+keyAlias=manarah
+storeFile=C:\\path\\to\\manarah-upload-keystore.jks
